@@ -1,0 +1,12 @@
+[project]
+name = "fisa-teren"
+version = "0.1.0"
+description = "Rough roof fit: kW, phase limit, eternit stop."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+fisa-teren = "fisa_teren.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
