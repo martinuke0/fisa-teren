@@ -20,6 +20,16 @@ Estul și vestul dau cam 80% dintr-un sud curat. Nu le compara cu un pliant dese
 
 Cifra e de discuție la poartă. Nu e studiu de producție și nu e avizul distribuitorului.
 
+## Cum îl arăți
+
+```bash
+PYTHONPATH=src python -m fisa_teren examples/sample.json
+```
+
+Îi dai 36 m², umbră mică, țiglă, o fază, sud.
+Îți răspunde 6.12 kW, fără stop: „Ar încăpea cam 6.1 kW, dar pe o fază te oprești în jur de 6 kW. Ori trifazat, ori mai puține panouri.”
+Firma schimbă plafonul de fază, wați pe metru și partea folosibilă în `config/default.json`.
+
 ## Problem
 
 The kW number is roof geometry, not a production study. It is area × usable × W/m², brought back to kilowatts:
@@ -125,6 +135,8 @@ Output (`examples/sample.out.json`), from `python -m fisa_teren examples/sample.
 ```
 
 ## Deploy
+
+Deploying for a paying client needs a commercial license; evaluation and private edits are free. See LICENSE.
 
 From a clone, with a virtual environment. Run it from the directory that contains `config/default.json`, or pass `--config`.
 
